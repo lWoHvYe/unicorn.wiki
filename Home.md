@@ -6,4 +6,4 @@ Welcome to the Unicorn wiki!
 
 另在search模块中，有试着使用QueryDSL来做查询连表等，较传统JPA似乎灵活不少，但并未被大规模使用。故未再fundational module中使用.
 
-项目当前基于Java 17构建，后续计划整合Spring Boot 3+，另会在其他branch中尝试后续版本的JDK，以及在Java 19中 preview的 Virtual Threads
+项目当前基于Java 20构建，并整合Spring Boot 3+，待21 release后，会停留在此LTS几个版本
